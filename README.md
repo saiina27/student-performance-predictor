@@ -17,3 +17,4 @@ Machine Learning web app that predicts student final grades based on study habit
 - Data visualization insights
 
 ## How to Run
+live Demo- https://tymqcxb4mvz9vhrvnmfj98.streamlit.app/
